@@ -521,7 +521,7 @@ def _get_dce_contract_list(date, var):
         "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
         "Cache-Control": "no-cache",
         "Connection": "close",
-        "Host": "www.dce.com.cn",
+        "Host": "portal.dce.com.cn",
         "Origin": "http://portal.dce.com.cn",
         "Pragma": "no-cache",
         "Upgrade-Insecure-Requests": "1",
@@ -814,7 +814,7 @@ def futures_dce_position_rank(
 ) -> dict:
     """
     大连商品交易所-每日持仓排名-具体合约
-    http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rcjccpm/index.html
+    http://portal.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rcjccpm/index.html
     :param date: 指定交易日; e.g., "20200511"
     :type date: str
     :param vars_list: 品种列表
@@ -836,7 +836,7 @@ def futures_dce_position_rank(
         "Connection": "keep-alive",
         "Content-Length": "160",
         "Content-Type": "application/x-www-form-urlencoded",
-        "Host": "www.dce.com.cn",
+        "Host": "portal.dce.com.cn",
         "Origin": "http://portal.dce.com.cn",
         "Pragma": "no-cache",
         "Referer": "http://portal.dce.com.cn/publicweb/quotesdata/memberDealPosiQuotes.html",
@@ -1065,7 +1065,7 @@ def futures_dce_position_rank(
 def futures_dce_position_rank_other(date: str = "20160104"):
     """
     大连商品交易所-每日持仓排名-具体合约-补充
-    http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rcjccpm/index.html
+    http://portal.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rcjccpm/index.html
     :param date: 交易日
     :type date: str
     :return: 合约具体名称列表
@@ -1075,7 +1075,7 @@ def futures_dce_position_rank_other(date: str = "20160104"):
     if date.strftime("%Y%m%d") not in calendar:
         warnings.warn("%s非交易日" % date.strftime("%Y%m%d"))
         return {}
-    url = "http://www.dce.com.cn/publicweb/quotesdata/memberDealPosiQuotes.html"
+    url = "http://portal.dce.com.cn/publicweb/quotesdata/memberDealPosiQuotes.html"
     payload = {
         "memberDealPosiQuotes.variety": "c",
         "memberDealPosiQuotes.trade_type": "0",

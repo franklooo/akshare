@@ -8,7 +8,7 @@ https://tsite.shfe.com.cn/statements/dataview.html?paramid=dailystock
 郑州商品交易所-交易数据-仓单日报
 http://www.czce.com.cn/cn/jysj/cdrb/H770310index_1.htm
 大连商品交易所-行情数据-统计数据-日统计-仓单日报
-http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/cdrb/index.html
+http://portal.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/cdrb/index.html
 广州期货交易所-行情数据-仓单日报
 http://www.gfex.com.cn/gfex/cdrb/hqsj_tjsj.shtml
 """
@@ -55,13 +55,13 @@ def futures_czce_warehouse_receipt(date: str = "20200702") -> dict:
 def futures_dce_warehouse_receipt(date: str = "20200702") -> dict:
     """
     大连商品交易所-行情数据-统计数据-日统计-仓单日报
-    http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/cdrb/index.html
+    http://portal.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/cdrb/index.html
     :param date: 交易日, e.g., "20200702"
     :type date: str
     :return: 指定日期的仓单日报数据
     :rtype: dict
     """
-    url = "http://www.dce.com.cn/publicweb/quotesdata/wbillWeeklyQuotes.html"
+    url = "http://portal.dce.com.cn/publicweb/quotesdata/wbillWeeklyQuotes.html"
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/83.0.4103.116 Safari/537.36"

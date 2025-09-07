@@ -527,7 +527,7 @@ def get_shfe_daily(date: str = "20220415") -> pd.DataFrame:
 def get_dce_daily(date: str = "20220308") -> pd.DataFrame:
     """
     大连商品交易所日交易数据
-    http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rxq/index.html
+    http://portal.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rxq/index.html
     :param date: 交易日, e.g., 20200416
     :type date: str
     :return: 具体交易日的个品种行情数据
@@ -547,7 +547,7 @@ def get_dce_daily(date: str = "20220308") -> pd.DataFrame:
         "Connection": "keep-alive",
         "Content-Length": "86",
         "Content-Type": "application/x-www-form-urlencoded",
-        "Host": "www.dce.com.cn",
+        "Host": "portal.dce.com.cn",
         "Origin": "http://portal.dce.com.cn",
         "Pragma": "no-cache",
         "Referer": "http://portal.dce.com.cn/publicweb/quotesdata/dayQuotesCh.html",
